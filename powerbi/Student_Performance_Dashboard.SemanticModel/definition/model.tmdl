@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Students","Subjects","Marks","Attendance"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Students
+ref table Subjects
+ref table Marks
+ref table Attendance
+ref table DimDate
+ref table _Measures
+ref table DateTableTemplate_314def18-9384-4771-9404-022a7877f906
+ref table LocalDateTable_88217bc7-27a0-45d7-8c49-014175e707f1
+

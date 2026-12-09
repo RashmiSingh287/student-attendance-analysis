@@ -1,0 +1,57 @@
+table Attendance
+	lineageTag: 507fafbc-5529-43e8-a834-355ea7262ae9
+
+	column attendance_id
+		dataType: string
+		isKey
+		lineageTag: c2d47dad-bdb1-406b-a9a4-7c3a4ad7d9fb
+		summarizeBy: none
+		sourceColumn: attendance_id
+
+	column student_id
+		dataType: string
+		lineageTag: 817a3ad4-348d-49d7-884f-09b9b071c2e0
+		summarizeBy: none
+		sourceColumn: student_id
+
+	column subject_id
+		dataType: string
+		lineageTag: 4f6eccc9-9a87-4f72-8af1-3b36e1a71d7c
+		summarizeBy: none
+		sourceColumn: subject_id
+
+	column total_classes
+		dataType: int64
+		formatString: 0
+		lineageTag: a077382b-40d0-40d4-99dc-78c9c7c0844c
+		summarizeBy: sum
+		sourceColumn: total_classes
+
+	column attended_classes
+		dataType: int64
+		formatString: 0
+		lineageTag: 32ca189c-bfb2-4ba3-b32d-c5175d3903f3
+		summarizeBy: sum
+		sourceColumn: attended_classes
+
+	column attendance_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 904bd061-3612-42b4-bd96-82ea27f9705f
+		summarizeBy: none
+		sourceColumn: attendance_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Attendance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\RASHMI\OneDrive\Desktop\project\student-attendance-analysis\data\clean\attendance.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"attendance_id", type text}, {"student_id", type text}, {"subject_id", type text}, {"total_classes", Int64.Type}, {"attended_classes", Int64.Type}, {"attendance_date", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

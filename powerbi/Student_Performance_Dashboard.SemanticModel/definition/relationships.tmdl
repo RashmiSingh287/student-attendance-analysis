@@ -1,0 +1,29 @@
+relationship 485d1ca0-3701-4164-9e75-864757d9e116
+	fromColumn: Marks.student_id
+	toColumn: Students.student_id
+
+relationship 433ca63c-eb6d-4eef-9a97-846a4bd1adfb
+	fromColumn: Marks.subject_id
+	toColumn: Subjects.subject_id
+
+relationship 9ddb5792-2f76-4f94-b347-751eaede3835
+	fromColumn: Attendance.student_id
+	toColumn: Students.student_id
+
+relationship 53981fbc-06e7-4edf-9027-064fbb05368c
+	fromColumn: Attendance.subject_id
+	toColumn: Subjects.subject_id
+
+relationship 17446ba3-589b-4d14-b4d0-d80f55a50912
+	fromColumn: Marks.exam_date
+	toColumn: DimDate.Date
+
+relationship 46084887-0eee-4405-9bdb-0cf0ee497318
+	fromColumn: Attendance.attendance_date
+	toColumn: DimDate.Date
+
+relationship db85ab9e-d59f-4f56-9414-a3cdeabdaa92
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Students.enrollment_date
+	toColumn: LocalDateTable_88217bc7-27a0-45d7-8c49-014175e707f1.Date
+

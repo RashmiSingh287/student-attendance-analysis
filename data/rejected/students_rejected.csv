@@ -1,0 +1,9 @@
+student_id,student_name,class,section,semester,enrollment_date,rejection_reason
+STU001,Navya Yadav,B.Tech CSE,A,Sem 3,2025-07-24,Duplicate student_id
+STU011,Siddharth Mishra,B.Tech AI & ML,C,Sem 4,2026-01-04,Duplicate student_id
+STU026,Atharv Yadav,B.Tech AI & ML,C,Sem 3,2025-07-04,Duplicate student_id
+STU051,Advik Mishra,B.Tech Data Science,B,Sem 4,2026-01-05,Duplicate student_id
+STU101,Anika Malhotra,B.Tech CSE,B,Sem 3,2025-07-25,Duplicate student_id
+STU251,,B.Tech CSE,A,Sem 3,2025-07-10,Missing required student field
+STU252,Karan Mehta,,B,Sem 4,2026-01-12,Missing required student field
+STU253,Riya Das,B.Tech AI & ML,C,Sem 3,invalid-date,Invalid enrollment_date format

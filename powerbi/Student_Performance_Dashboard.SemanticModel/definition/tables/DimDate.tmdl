@@ -1,0 +1,47 @@
+table DimDate
+	lineageTag: 0c60a52f-e11c-4847-9d98-1d10a1b17ccb
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: de194eb7-feca-47c4-8049-39e9f9001da5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Year = YEAR(DimDate[Date])
+		dataType: int64
+		formatString: 0
+		lineageTag: b4b64870-f281-425b-82a2-91eba6084433
+		summarizeBy: none
+
+	column MonthNumber = MONTH(DimDate[Date])
+		dataType: int64
+		formatString: 0
+		lineageTag: 4942600c-1124-4ddd-a38f-cb0b7ed8ed79
+		summarizeBy: none
+
+	column MonthName = FORMAT(DimDate[Date], "MMMM")
+		dataType: string
+		lineageTag: 39a8b9fe-5d9b-41fe-be79-8b63b57483e1
+		summarizeBy: none
+		sortByColumn: MonthNumber
+
+	column Quarter = "Q" & FORMAT(DimDate[Date], "Q")
+		dataType: string
+		lineageTag: 9a78fe73-2e4b-491c-becc-b5f15dd09fe1
+		summarizeBy: none
+
+	column YearMonth = FORMAT(DimDate[Date], "yyyy-MM")
+		dataType: string
+		lineageTag: 215c98bf-cfa9-444d-834c-92daa8f4ef54
+		summarizeBy: none
+
+	partition DimDate = calculated
+		mode: import
+		source = CALENDAR(DATE(2025, 7, 1), DATE(2026, 6, 30))
+
+	annotation PBI_Id = ac4cb4b07e0c4d64828bcd10cce2ed18
+

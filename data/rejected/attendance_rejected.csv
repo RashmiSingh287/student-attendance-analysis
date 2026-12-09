@@ -1,0 +1,26 @@
+attendance_id,student_id,subject_id,total_classes,attended_classes,attendance_date,rejection_reason
+ATT0003,STU001,SUB102,32.0,19.0,2025-09-18,Duplicate attendance_id
+ATT0073,STU007,SUB101,31.0,23.0,2025-09-18,Duplicate attendance_id
+ATT0211,STU018,SUB104,32.0,22.0,2026-02-18,Duplicate attendance_id
+ATT0111,STU010,SUB102,25.0,20.0,2026-02-18,Duplicate attendance_id
+ATT0301,STU026,SUB101,27.0,16.0,2025-09-18,Duplicate attendance_id
+ATT0041,STU004,SUB103,28.0,27.0,2026-02-18,Duplicate attendance_id
+ATT0151,STU013,SUB104,26.0,21.0,2025-09-18,Duplicate attendance_id
+ATT0019,STU002,SUB104,29.0,20.0,2025-09-18,Duplicate attendance_id
+ATT9011,STU084,SUB105,,22.0,2026-02-18,Missing required attendance field
+ATT9012,STU152,SUB101,29.0,24.0,,Missing required attendance field
+ATT9010,STU019,SUB103,28.0,,2025-09-18,Missing required attendance field
+ATT9013,STU215,SUB106,27.0,21.0,2026-99-99,Invalid attendance_date format
+ATT9004,STU105,SUB105,-10.0,5.0,2026-04-22,Negative attendance or non-positive total_classes
+ATT9002,STU031,SUB104,28.0,-2.0,2025-11-20,Negative attendance or non-positive total_classes
+ATT9003,STU062,SUB102,0.0,0.0,2026-02-18,Negative attendance or non-positive total_classes
+ATT9001,STU007,SUB101,30.0,-4.0,2025-09-18,Negative attendance or non-positive total_classes
+ATT9007,STU093,SUB106,30.0,35.0,2026-02-18,attended_classes exceeds total_classes
+ATT9009,STU176,SUB104,24.0,27.0,2025-09-18,attended_classes exceeds total_classes
+ATT9008,STU137,SUB102,28.0,30.0,2026-04-22,attended_classes exceeds total_classes
+ATT9006,STU048,SUB103,26.0,31.0,2025-11-20,attended_classes exceeds total_classes
+ATT9005,STU012,SUB101,25.0,29.0,2025-09-18,attended_classes exceeds total_classes
+ATT9014,STU999,SUB101,30.0,25.0,2025-09-18,Invalid foreign key (student_id or subject_id not found)
+ATT9017,STU777,SUB104,25.0,18.0,2026-04-22,Invalid foreign key (student_id or subject_id not found)
+ATT9016,STU251,SUB102,26.0,19.0,2026-02-18,Invalid foreign key (student_id or subject_id not found)
+ATT9015,STU040,SUB999,28.0,20.0,2025-11-20,Invalid foreign key (student_id or subject_id not found)

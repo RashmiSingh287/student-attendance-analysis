@@ -1,0 +1,7 @@
+subject_id,subject_name,subject_code,maximum_marks,passing_marks
+SUB101,Data Structures & Algorithms,CS201,100,40
+SUB102,Database Management Systems,CS202,100,40
+SUB103,Python for Data Science,DA201,100,40
+SUB104,Probability & Statistics,MA201,100,40
+SUB105,Computer Networks,CS203,100,40
+SUB106,Discrete Mathematics,MA202,100,40

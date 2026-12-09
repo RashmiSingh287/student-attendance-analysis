@@ -1,0 +1,18 @@
+issue,rule_applied,rows_affected
+Students: Inconsistent text casing/whitespace,"Trim whitespace and standardize casing for student_name, class, section, semester",36
+Students: Duplicate student records,Keep first occurrence per student_id and move duplicates to rejected,5
+Students: Missing required values,"Reject rows with NULL in student_id, student_name, class, section, semester, or enrollment_date",2
+Students: Invalid enrollment_date,Parse enrollment_date as YYYY-MM-DD and reject invalid dates,1
+Subjects: Duplicate/formatting check,Standardize IDs/codes and verify unique subject_id,0
+Marks: Inconsistent exam_type casing/whitespace,Trim whitespace and normalize exam_type to Mid-Term / End-Term,10
+Marks: Duplicate records,Keep first occurrence per marks_id and move duplicates to rejected,10
+Marks: Missing values,"Reject rows with NULL in marks_obtained, exam_date, or key columns",4
+Marks: Invalid exam_date,Parse exam_date as YYYY-MM-DD and reject invalid dates,1
+Marks: Out-of-range or negative marks,Enforce 0 <= marks_obtained <= maximum_marks and maximum_marks > 0,8
+Marks: Invalid foreign keys,Verify student_id in clean students and subject_id in clean subjects,5
+Attendance: Duplicate records,Keep first occurrence per attendance_id and move duplicates to rejected,8
+Attendance: Missing values,"Reject rows with NULL in attended_classes, total_classes, attendance_date, or key columns",3
+Attendance: Invalid attendance_date,Parse attendance_date as YYYY-MM-DD and reject invalid dates,1
+Attendance: Negative attendance or zero/negative total_classes,Enforce total_classes > 0 and attended_classes >= 0,4
+Attendance: Attended classes > total classes,Enforce attended_classes <= total_classes,5
+Attendance: Invalid foreign keys,Verify student_id in clean students and subject_id in clean subjects,4

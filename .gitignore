@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local SQLite database generated during testing
+sql/*.db
+*.sqlite
+*.sqlite3
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+
+# Power BI temporary / cache / backup files
+*.pbix.tmp
+*.pbi.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Power BI local cache and settings
+**/.pbi/cache.abf
+**/.pbi/localSettings.json

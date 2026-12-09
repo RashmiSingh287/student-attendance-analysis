@@ -1,0 +1,29 @@
+marks_id,student_id,subject_id,exam_type,marks_obtained,maximum_marks,exam_date,rejection_reason
+MRK0136,STU012,SUB102,End-Term,40.0,100,2025-12-12,Duplicate marks_id
+MRK0001,STU001,SUB101,Mid-Term,31.0,100,2025-10-10,Duplicate marks_id
+MRK0106,STU009,SUB105,End-Term,61.0,100,2026-05-15,Duplicate marks_id
+MRK0046,STU004,SUB105,End-Term,88.0,100,2026-05-15,Duplicate marks_id
+MRK0016,STU002,SUB102,End-Term,55.0,100,2025-12-12,Duplicate marks_id
+MRK0091,STU008,SUB104,Mid-Term,60.0,100,2026-03-10,Duplicate marks_id
+MRK0076,STU007,SUB102,End-Term,74.0,100,2025-12-12,Duplicate marks_id
+MRK0031,STU003,SUB104,Mid-Term,47.0,100,2025-10-10,Duplicate marks_id
+MRK0121,STU011,SUB101,Mid-Term,56.0,100,2026-03-10,Duplicate marks_id
+MRK0061,STU006,SUB101,Mid-Term,41.0,100,2025-10-10,Duplicate marks_id
+MRK9010,STU055,SUB104,End-Term,,100,2025-12-12,Missing required marks field
+MRK9009,STU014,SUB101,Mid-Term,,100,2025-10-10,Missing required marks field
+MRK9012,STU144,SUB105,End-Term,,100,2026-05-15,Missing required marks field
+MRK9011,STU099,SUB103,Mid-Term,72.0,100,,Missing required marks field
+MRK9013,STU201,SUB106,Mid-Term,66.0,100,2025-13-45,Invalid exam_date format
+MRK9008,STU120,SUB102,End-Term,125.0,100,2026-05-15,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9002,STU018,SUB104,End-Term,-5.0,100,2025-12-12,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9005,STU011,SUB103,Mid-Term,108.0,100,2025-10-10,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9004,STU077,SUB106,End-Term,-20.0,100,2026-05-15,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9001,STU005,SUB101,Mid-Term,-12.0,100,2025-10-10,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9007,STU089,SUB101,Mid-Term,102.0,100,2026-03-10,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9006,STU033,SUB105,End-Term,115.0,100,2025-12-12,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9003,STU042,SUB102,Mid-Term,-1.0,100,2026-03-10,"Invalid marks_obtained (negative, > maximum_marks, or non-numeric)"
+MRK9018,STU064,SUB777,End-Term,58.0,100,2026-05-15,Invalid foreign key (student_id or subject_id not found)
+MRK9015,STU888,SUB102,End-Term,81.0,100,2025-12-12,Invalid foreign key (student_id or subject_id not found)
+MRK9014,STU999,SUB101,Mid-Term,74.0,100,2025-10-10,Invalid foreign key (student_id or subject_id not found)
+MRK9017,STU251,SUB103,Mid-Term,77.0,100,2025-10-10,Invalid foreign key (student_id or subject_id not found)
+MRK9016,STU022,SUB999,Mid-Term,69.0,100,2026-03-10,Invalid foreign key (student_id or subject_id not found)

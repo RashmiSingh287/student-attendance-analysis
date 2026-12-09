@@ -1,0 +1,259 @@
+student_id,student_name,class,section,semester,enrollment_date
+STU001,Navya Yadav,B.Tech CSE,A,Sem 3,2025-07-24
+STU002,Simran Kumar,B.Tech AI & ML,B,Sem 3,2025-07-05
+STU003,  sneha kumar  ,b.tech cse, b ,SEM 3,2025-07-01
+STU004,Ishaan Patel,B.Tech CSE,B,Sem 4,2026-01-17
+STU005,Harsh Malhotra,B.Tech CSE,C,Sem 4,2026-01-15
+STU006,Ritika Jain,B.Tech CSE,B,Sem 3,2025-07-06
+STU007,Atharv Nair,B.Tech Data Science,C,Sem 3,2025-07-12
+STU008,Aarav Malhotra,B.Tech Data Science,C,Sem 4,2026-01-03
+STU009,Sai Verma,B.Tech AI & ML,C,Sem 4,2026-01-03
+STU010,Harsh Bansal,B.Tech AI & ML,A,Sem 4,2026-01-23
+STU011,Siddharth Mishra,B.Tech AI & ML,C,Sem 4,2026-01-04
+STU012,Diya Bose,B.Tech AI & ML,C,Sem 3,2025-07-13
+STU013,Varun Mishra,B.Tech CSE,A,Sem 3,2025-07-04
+STU014,Krishna Agarwal,B.Tech CSE,B,Sem 3,2025-07-11
+STU015,  neha joshi  ,b.tech cse, a ,SEM 3,2025-07-20
+STU016,Ritika Chopra,B.Tech AI & ML,C,Sem 3,2025-07-14
+STU017,Navya Chauhan,B.Tech AI & ML,B,Sem 4,2026-01-19
+STU018,Meera Bose,B.Tech Data Science,A,Sem 4,2026-01-09
+STU019,Vivaan Reddy,B.Tech Data Science,B,Sem 3,2025-07-25
+STU020,Aditi Pandey,B.Tech CSE,B,Sem 3,2025-07-21
+STU021,Ira Chopra,B.Tech CSE,C,Sem 4,2026-01-27
+STU022,Myra Yadav,B.Tech AI & ML,C,Sem 4,2026-01-23
+STU023,Arjun Nair,B.Tech Data Science,A,Sem 4,2026-01-03
+STU024,Krishna Patel,B.Tech Data Science,A,Sem 3,2025-07-17
+STU025,Rahul Bose,B.Tech AI & ML,C,Sem 3,2025-07-23
+STU026,Atharv Yadav,B.Tech AI & ML,C,Sem 3,2025-07-04
+STU027,Neha Gupta,B.Tech Data Science,C,Sem 4,2026-01-12
+STU028,  shaurya tiwari  ,b.tech cse, c ,SEM 4,2026-01-26
+STU029,Siddharth Iyer,B.Tech CSE,B,Sem 3,2025-07-09
+STU030,Kriti Kumar,B.Tech AI & ML,B,Sem 3,2025-07-13
+STU031,Reyansh Saxena,B.Tech Data Science,C,Sem 4,2026-01-27
+STU032,Nikhil Das,B.Tech CSE,B,Sem 4,2026-01-28
+STU033,Dev Chopra,B.Tech CSE,A,Sem 4,2026-01-24
+STU034,Reyansh Singh,B.Tech Data Science,A,Sem 3,2025-07-20
+STU035,Arjun Rao,B.Tech AI & ML,B,Sem 3,2025-07-09
+STU036,Ananya Rao,B.Tech CSE,B,Sem 4,2026-01-26
+STU037,Meera Singh,B.Tech AI & ML,A,Sem 3,2025-07-25
+STU038,Priya Jain,B.Tech CSE,B,Sem 4,2026-01-28
+STU039,Reyansh Mishra,B.Tech CSE,C,Sem 3,2025-07-26
+STU040,Advik Nair,B.Tech CSE,C,Sem 3,2025-07-22
+STU041,Aarav Bansal,B.Tech Data Science,C,Sem 3,2025-07-02
+STU042,Ayaan Verma,B.Tech Data Science,C,Sem 3,2025-07-23
+STU043,Rohan Jain,B.Tech CSE,C,Sem 4,2026-01-23
+STU044,Reyansh Kulkarni,B.Tech Data Science,C,Sem 3,2025-07-24
+STU045,Anika Reddy,B.Tech CSE,C,Sem 4,2026-01-15
+STU046,  meera pandey  ,b.tech ai & ml, b ,SEM 4,2026-01-05
+STU047,Aditya Patel,B.Tech CSE,A,Sem 4,2026-01-20
+STU048,Shreya Pandey,B.Tech CSE,A,Sem 3,2025-07-18
+STU049,Shaurya Kapoor,B.Tech Data Science,B,Sem 3,2025-07-05
+STU050,Priya Patel,B.Tech AI & ML,B,Sem 4,2026-01-13
+STU051,Advik Mishra,B.Tech Data Science,B,Sem 4,2026-01-05
+STU052,Meera Joshi,B.Tech Data Science,B,Sem 4,2026-01-20
+STU053,Anika Chopra,B.Tech CSE,B,Sem 3,2025-07-15
+STU054,Nandini Das,B.Tech CSE,C,Sem 3,2025-07-04
+STU055,Arjun Joshi,B.Tech Data Science,C,Sem 4,2026-01-18
+STU056,Kriti Agarwal,B.Tech Data Science,C,Sem 4,2026-01-07
+STU057,Nikhil Joshi,B.Tech CSE,A,Sem 3,2025-07-12
+STU058,Ayaan Reddy,B.Tech Data Science,B,Sem 4,2026-01-16
+STU059,Meera Mishra,B.Tech Data Science,B,Sem 4,2026-01-09
+STU060,Saanvi Chauhan,B.Tech Data Science,B,Sem 3,2025-07-18
+STU061,Kriti Bose,B.Tech Data Science,B,Sem 4,2026-01-25
+STU062,Dev Bose,B.Tech Data Science,A,Sem 3,2025-07-23
+STU063,Kavya Jain,B.Tech Data Science,A,Sem 3,2025-07-04
+STU064,Manav Jain,B.Tech CSE,A,Sem 3,2025-07-08
+STU065,Riya Patel,B.Tech CSE,A,Sem 3,2025-07-21
+STU066,Pari Deshmukh,B.Tech AI & ML,B,Sem 3,2025-07-11
+STU067,Atharv Pandey,B.Tech CSE,B,Sem 4,2026-01-11
+STU068,Vihaan Sinha,B.Tech AI & ML,B,Sem 4,2026-01-09
+STU069,Ayaan Saxena,B.Tech CSE,C,Sem 3,2025-07-18
+STU070,Rahul Reddy,B.Tech Data Science,B,Sem 3,2025-07-05
+STU071,Myra Jain,B.Tech AI & ML,C,Sem 4,2026-01-16
+STU072,Harsh Sinha,B.Tech CSE,B,Sem 3,2025-07-13
+STU073,Diya Gupta,B.Tech AI & ML,A,Sem 3,2025-07-13
+STU074,Nandini Kumar,B.Tech CSE,A,Sem 3,2025-07-26
+STU075,Siddharth Reddy,B.Tech CSE,A,Sem 4,2026-01-14
+STU076,Neha Das,B.Tech CSE,A,Sem 4,2026-01-07
+STU077,Dev Mishra,B.Tech Data Science,B,Sem 4,2026-01-19
+STU078,Nikhil Verma,B.Tech CSE,C,Sem 3,2025-07-16
+STU079,  simran jain  ,b.tech data science, b ,SEM 4,2026-01-22
+STU080,Aadhya Bose,B.Tech AI & ML,A,Sem 4,2026-01-17
+STU081,Kiara Mehta,B.Tech Data Science,C,Sem 3,2025-07-15
+STU082,Vivaan Malhotra,B.Tech AI & ML,B,Sem 3,2025-07-18
+STU083,Aarav Mehta,B.Tech CSE,A,Sem 4,2026-01-01
+STU084,Varun Rao,B.Tech CSE,A,Sem 3,2025-07-17
+STU085,Myra Iyer,B.Tech Data Science,B,Sem 4,2026-01-18
+STU086,Harsh Pandey,B.Tech Data Science,C,Sem 4,2026-01-22
+STU087,Kavya Saxena,B.Tech AI & ML,B,Sem 4,2026-01-22
+STU088,Vihaan Singh,B.Tech Data Science,C,Sem 4,2026-01-13
+STU089,Kriti Mishra,B.Tech AI & ML,A,Sem 3,2025-07-28
+STU090,Yash Bhat,B.Tech Data Science,B,Sem 3,2025-07-10
+STU091,Rohan Verma,B.Tech AI & ML,C,Sem 4,2026-01-14
+STU092,Dev Rao,B.Tech AI & ML,A,Sem 4,2026-01-12
+STU093,Karan Gupta,B.Tech Data Science,B,Sem 4,2026-01-23
+STU094,Anika Deshmukh,B.Tech CSE,A,Sem 3,2025-07-11
+STU095,Aadhya Singh,B.Tech Data Science,C,Sem 4,2026-01-20
+STU096,Aarav Jain,B.Tech Data Science,B,Sem 3,2025-07-23
+STU097,Nandini Nair,B.Tech Data Science,A,Sem 3,2025-07-25
+STU098,Aditi Bose,B.Tech Data Science,B,Sem 3,2025-07-01
+STU099,Varun Kapoor,B.Tech Data Science,A,Sem 4,2026-01-07
+STU100,Ira Mehta,B.Tech AI & ML,C,Sem 4,2026-01-09
+STU101,Anika Malhotra,B.Tech CSE,B,Sem 3,2025-07-25
+STU102,Rahul Gupta,B.Tech CSE,B,Sem 4,2026-01-21
+STU103,Ira Sinha,B.Tech CSE,C,Sem 3,2025-07-12
+STU104,Sai Yadav,B.Tech AI & ML,C,Sem 4,2026-01-20
+STU105,Vihaan Malhotra,B.Tech AI & ML,A,Sem 3,2025-07-14
+STU106,Sai Mehta,B.Tech CSE,B,Sem 3,2025-07-06
+STU107,Ananya Rao,B.Tech Data Science,C,Sem 3,2025-07-10
+STU108,Gaurav Chopra,B.Tech AI & ML,B,Sem 3,2025-07-16
+STU109,Saanvi Kapoor,B.Tech CSE,B,Sem 4,2026-01-10
+STU110,Ananya Bose,B.Tech Data Science,A,Sem 4,2026-01-17
+STU111,  vivaan iyer  ,b.tech cse, a ,SEM 3,2025-07-10
+STU112,Saanvi Kapoor,B.Tech CSE,A,Sem 4,2026-01-16
+STU113,Pooja Kulkarni,B.Tech Data Science,C,Sem 4,2026-01-14
+STU114,Pooja Tiwari,B.Tech AI & ML,C,Sem 4,2026-01-26
+STU115,Navya Patel,B.Tech Data Science,A,Sem 4,2026-01-03
+STU116,Ananya Chopra,B.Tech Data Science,C,Sem 3,2025-07-13
+STU117,Simran Chopra,B.Tech CSE,A,Sem 3,2025-07-02
+STU118,Sneha Verma,B.Tech Data Science,A,Sem 3,2025-07-15
+STU119,Aditya Verma,B.Tech CSE,B,Sem 3,2025-07-11
+STU120,Gaurav Tiwari,B.Tech CSE,C,Sem 3,2025-07-09
+STU121,Atharv Agarwal,B.Tech CSE,A,Sem 4,2026-01-04
+STU122,Krishna Sharma,B.Tech Data Science,A,Sem 3,2025-07-14
+STU123,Myra Agarwal,B.Tech AI & ML,B,Sem 3,2025-07-24
+STU124,Atharv Joshi,B.Tech CSE,C,Sem 4,2026-01-14
+STU125,Diya Reddy,B.Tech CSE,A,Sem 3,2025-07-27
+STU126,Riya Rao,B.Tech Data Science,A,Sem 3,2025-07-05
+STU127,Ananya Kumar,B.Tech AI & ML,A,Sem 3,2025-07-01
+STU128,Harsh Sharma,B.Tech CSE,C,Sem 3,2025-07-18
+STU129,Arjun Yadav,B.Tech Data Science,C,Sem 3,2025-07-24
+STU130,Rohan Jain,B.Tech Data Science,B,Sem 4,2026-01-05
+STU131,Muskan Jain,B.Tech CSE,A,Sem 3,2025-07-26
+STU132,Kriti Pandey,B.Tech AI & ML,A,Sem 4,2026-01-11
+STU133,Ayaan Joshi,B.Tech AI & ML,A,Sem 3,2025-07-17
+STU134,Kavya Agarwal,B.Tech CSE,C,Sem 3,2025-07-03
+STU135,Neha Mehta,B.Tech CSE,C,Sem 4,2026-01-05
+STU136,Dev Saxena,B.Tech Data Science,C,Sem 4,2026-01-09
+STU137,Ayaan Yadav,B.Tech CSE,C,Sem 4,2026-01-05
+STU138,Vihaan Patel,B.Tech Data Science,A,Sem 3,2025-07-28
+STU139,Simran Sharma,B.Tech AI & ML,B,Sem 3,2025-07-17
+STU140,Sneha Kapoor,B.Tech AI & ML,B,Sem 4,2026-01-16
+STU141,Ishaan Iyer,B.Tech CSE,B,Sem 3,2025-07-17
+STU142,Saanvi Mishra,B.Tech AI & ML,A,Sem 4,2026-01-01
+STU143,Ayaan Reddy,B.Tech AI & ML,C,Sem 4,2026-01-08
+STU144,Ishaan Chauhan,B.Tech CSE,C,Sem 4,2026-01-19
+STU145,Priya Yadav,B.Tech AI & ML,C,Sem 3,2025-07-28
+STU146,Simran Bose,B.Tech CSE,A,Sem 4,2026-01-23
+STU147,Pari Agarwal,B.Tech CSE,C,Sem 3,2025-07-25
+STU148,Krishna Tiwari,B.Tech CSE,B,Sem 3,2025-07-27
+STU149,Varun Patel,B.Tech AI & ML,C,Sem 3,2025-07-26
+STU150,Saanvi Das,B.Tech Data Science,B,Sem 3,2025-07-25
+STU151,Myra Bose,B.Tech Data Science,B,Sem 4,2026-01-21
+STU152,Aditi Yadav,B.Tech CSE,C,Sem 4,2026-01-26
+STU153,Manav Kulkarni,B.Tech CSE,A,Sem 4,2026-01-06
+STU154,Anika Sharma,B.Tech AI & ML,C,Sem 4,2026-01-11
+STU155,Simran Kapoor,B.Tech CSE,B,Sem 4,2026-01-09
+STU156,  sneha yadav  ,b.tech data science, a ,SEM 4,2026-01-17
+STU157,Kavya Das,B.Tech CSE,B,Sem 3,2025-07-11
+STU158,Priya Singh,B.Tech CSE,A,Sem 3,2025-07-20
+STU159,Vivaan Chopra,B.Tech CSE,A,Sem 4,2026-01-03
+STU160,Pooja Kapoor,B.Tech CSE,B,Sem 3,2025-07-06
+STU161,Navya Bose,B.Tech Data Science,B,Sem 3,2025-07-08
+STU162,Aarav Das,B.Tech AI & ML,A,Sem 3,2025-07-19
+STU163,Gaurav Singh,B.Tech CSE,A,Sem 4,2026-01-09
+STU164,Ananya Kapoor,B.Tech AI & ML,A,Sem 4,2026-01-28
+STU165,Saanvi Chopra,B.Tech CSE,B,Sem 3,2025-07-04
+STU166,Atharv Chauhan,B.Tech CSE,C,Sem 4,2026-01-24
+STU167,Myra Chauhan,B.Tech CSE,A,Sem 3,2025-07-08
+STU168,Sai Jain,B.Tech Data Science,B,Sem 3,2025-07-21
+STU169,Dev Malhotra,B.Tech Data Science,A,Sem 4,2026-01-22
+STU170,Aditya Reddy,B.Tech AI & ML,B,Sem 4,2026-01-04
+STU171,Neha Singh,B.Tech CSE,A,Sem 3,2025-07-24
+STU172,Karan Agarwal,B.Tech Data Science,A,Sem 4,2026-01-07
+STU173,Reyansh Jain,B.Tech AI & ML,C,Sem 4,2026-01-10
+STU174,Tanya Nair,B.Tech CSE,A,Sem 4,2026-01-05
+STU175,Vihaan Kapoor,B.Tech AI & ML,A,Sem 3,2025-07-15
+STU176,Anika Bose,B.Tech Data Science,C,Sem 3,2025-07-13
+STU177,Saanvi Singh,B.Tech AI & ML,A,Sem 4,2026-01-14
+STU178,Ayaan Kumar,B.Tech Data Science,C,Sem 3,2025-07-06
+STU179,Manav Sharma,B.Tech CSE,A,Sem 3,2025-07-26
+STU180,Nandini Pandey,B.Tech Data Science,C,Sem 4,2026-01-12
+STU181,Rahul Patel,B.Tech AI & ML,A,Sem 4,2026-01-23
+STU182,Aadhya Das,B.Tech CSE,C,Sem 3,2025-07-26
+STU183,Meera Verma,B.Tech CSE,A,Sem 4,2026-01-23
+STU184,Aditya Bhat,B.Tech AI & ML,C,Sem 4,2026-01-06
+STU185,Ira Rao,B.Tech Data Science,C,Sem 4,2026-01-01
+STU186,Rohan Iyer,B.Tech CSE,B,Sem 3,2025-07-13
+STU187,Pari Kumar,B.Tech Data Science,B,Sem 4,2026-01-12
+STU188,Karan Joshi,B.Tech Data Science,C,Sem 4,2026-01-13
+STU189,Karan Yadav,B.Tech Data Science,B,Sem 3,2025-07-27
+STU190,Meera Patel,B.Tech Data Science,C,Sem 3,2025-07-24
+STU191,Muskan Rao,B.Tech AI & ML,C,Sem 4,2026-01-21
+STU192,Anika Bose,B.Tech Data Science,A,Sem 4,2026-01-09
+STU193,Tanya Mehta,B.Tech Data Science,B,Sem 4,2026-01-12
+STU194,Ayaan Saxena,B.Tech Data Science,C,Sem 3,2025-07-26
+STU195,Ishaan Mishra,B.Tech CSE,C,Sem 3,2025-07-12
+STU196,Advik Singh,B.Tech CSE,A,Sem 4,2026-01-19
+STU197,Neha Mishra,B.Tech CSE,C,Sem 3,2025-07-10
+STU198,Krishna Kulkarni,B.Tech AI & ML,C,Sem 4,2026-01-07
+STU199,  krishna singh  ,b.tech cse, c ,SEM 3,2025-07-04
+STU200,Rohan Tiwari,B.Tech AI & ML,C,Sem 4,2026-01-06
+STU201,Meera Saxena,B.Tech AI & ML,B,Sem 3,2025-07-18
+STU202,Ananya Pandey,B.Tech CSE,C,Sem 3,2025-07-28
+STU203,Anika Tiwari,B.Tech CSE,B,Sem 4,2026-01-12
+STU204,Kriti Pandey,B.Tech Data Science,A,Sem 4,2026-01-27
+STU205,Diya Joshi,B.Tech Data Science,C,Sem 4,2026-01-14
+STU206,Harsh Mehta,B.Tech CSE,B,Sem 4,2026-01-26
+STU207,Ananya Jain,B.Tech AI & ML,A,Sem 4,2026-01-21
+STU208,Atharv Bhat,B.Tech Data Science,B,Sem 3,2025-07-13
+STU209,Nikhil Mishra,B.Tech CSE,A,Sem 4,2026-01-08
+STU210,Aadhya Agarwal,B.Tech CSE,B,Sem 4,2026-01-23
+STU211,Sneha Patel,B.Tech CSE,A,Sem 4,2026-01-10
+STU212,Reyansh Jain,B.Tech CSE,C,Sem 3,2025-07-22
+STU213,Sai Malhotra,B.Tech AI & ML,A,Sem 3,2025-07-06
+STU214,Vivaan Agarwal,B.Tech Data Science,C,Sem 4,2026-01-27
+STU215,Siddharth Gupta,B.Tech CSE,B,Sem 3,2025-07-23
+STU216,Navya Kapoor,B.Tech Data Science,B,Sem 4,2026-01-04
+STU217,Sneha Patel,B.Tech Data Science,B,Sem 4,2026-01-16
+STU218,Rohan Tiwari,B.Tech Data Science,A,Sem 4,2026-01-28
+STU219,Vivaan Bose,B.Tech CSE,C,Sem 4,2026-01-21
+STU220,Diya Joshi,B.Tech Data Science,A,Sem 3,2025-07-12
+STU221,  aadhya tiwari  ,b.tech cse, a ,SEM 4,2026-01-23
+STU222,Nandini Deshmukh,B.Tech Data Science,B,Sem 4,2026-01-10
+STU223,Tanya Deshmukh,B.Tech Data Science,A,Sem 3,2025-07-26
+STU224,Sneha Kapoor,B.Tech CSE,A,Sem 4,2026-01-05
+STU225,Rohan Gupta,B.Tech CSE,A,Sem 3,2025-07-01
+STU226,Dev Kulkarni,B.Tech CSE,B,Sem 4,2026-01-19
+STU227,Saanvi Patel,B.Tech CSE,A,Sem 4,2026-01-25
+STU228,Meera Chauhan,B.Tech AI & ML,A,Sem 3,2025-07-03
+STU229,Meera Bhat,B.Tech CSE,A,Sem 4,2026-01-22
+STU230,Ira Bhat,B.Tech Data Science,A,Sem 3,2025-07-11
+STU231,Siddharth Reddy,B.Tech AI & ML,C,Sem 3,2025-07-04
+STU232,Diya Patel,B.Tech CSE,A,Sem 3,2025-07-24
+STU233,Varun Sinha,B.Tech CSE,C,Sem 3,2025-07-19
+STU234,Nandini Malhotra,B.Tech AI & ML,C,Sem 4,2026-01-28
+STU235,Anika Patel,B.Tech CSE,B,Sem 3,2025-07-19
+STU236,Advik Bhat,B.Tech Data Science,C,Sem 4,2026-01-16
+STU237,Aadhya Saxena,B.Tech CSE,B,Sem 4,2026-01-02
+STU238,Aadhya Das,B.Tech CSE,A,Sem 4,2026-01-12
+STU239,Sai Deshmukh,B.Tech Data Science,A,Sem 3,2025-07-11
+STU240,Reyansh Bose,B.Tech CSE,B,Sem 4,2026-01-16
+STU241,Dev Verma,B.Tech CSE,A,Sem 4,2026-01-06
+STU242,Priya Mishra,B.Tech CSE,C,Sem 3,2025-07-25
+STU243,Yash Das,B.Tech AI & ML,B,Sem 3,2025-07-02
+STU244,Navya Yadav,B.Tech CSE,A,Sem 3,2025-07-20
+STU245,Gaurav Gupta,B.Tech CSE,A,Sem 3,2025-07-12
+STU246,Vihaan Kumar,B.Tech AI & ML,A,Sem 3,2025-07-09
+STU247,Advik Verma,B.Tech CSE,B,Sem 4,2026-01-08
+STU248,Myra Reddy,B.Tech AI & ML,A,Sem 3,2025-07-27
+STU249,Shreya Singh,B.Tech CSE,B,Sem 3,2025-07-18
+STU250,Ishaan Jain,B.Tech AI & ML,A,Sem 4,2026-01-23
+STU251,,B.Tech CSE,A,Sem 3,2025-07-10
+STU252,Karan Mehta,,B,Sem 4,2026-01-12
+STU253,Riya Das,B.Tech AI & ML,C,Sem 3,invalid-date
+STU001,Navya Yadav,B.Tech CSE,A,Sem 3,2025-07-24
+STU011,Siddharth Mishra,B.Tech AI & ML,C,Sem 4,2026-01-04
+STU026,Atharv Yadav,B.Tech AI & ML,C,Sem 3,2025-07-04
+STU051,Advik Mishra,B.Tech Data Science,B,Sem 4,2026-01-05
+STU101,Anika Malhotra,B.Tech CSE,B,Sem 3,2025-07-25

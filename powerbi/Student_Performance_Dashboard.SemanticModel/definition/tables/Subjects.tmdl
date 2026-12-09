@@ -1,0 +1,48 @@
+table Subjects
+	lineageTag: bc68d9db-08b9-43ec-8b61-58e9c2f336df
+
+	column subject_id
+		dataType: string
+		isKey
+		lineageTag: 2b3b5086-30e8-41ac-a04d-3215b8f2451f
+		summarizeBy: none
+		sourceColumn: subject_id
+
+	column subject_name
+		dataType: string
+		lineageTag: ef813b5f-7d93-403d-99b0-aabd6f411da2
+		summarizeBy: none
+		sourceColumn: subject_name
+
+	column subject_code
+		dataType: string
+		lineageTag: a70a5160-0e0c-4f32-b1be-997e6ff8046b
+		summarizeBy: none
+		sourceColumn: subject_code
+
+	column maximum_marks
+		dataType: int64
+		formatString: 0
+		lineageTag: 41577a68-e21f-4d45-b441-5468f016b8df
+		summarizeBy: none
+		sourceColumn: maximum_marks
+
+	column passing_marks
+		dataType: int64
+		formatString: 0
+		lineageTag: d5ac630d-c0df-4333-8b87-8dbb7eeb2c93
+		summarizeBy: none
+		sourceColumn: passing_marks
+
+	partition Subjects = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\RASHMI\OneDrive\Desktop\project\student-attendance-analysis\data\clean\subjects.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"subject_id", type text}, {"subject_name", type text}, {"subject_code", type text}, {"maximum_marks", Int64.Type}, {"passing_marks", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

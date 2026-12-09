@@ -1,0 +1,73 @@
+{
+  "total_students": 250,
+  "total_subjects": 6,
+  "total_marks_records": 3000,
+  "total_attendance_records": 3000,
+  "average_marks": 60.45,
+  "overall_pass_percentage": 88.8,
+  "overall_fail_percentage": 11.2,
+  "average_attendance_percentage": 77.26,
+  "students_passed": 222,
+  "students_failed": 28,
+  "students_below_75_attendance": 93,
+  "students_requiring_academic_attention": 93,
+  "exam_record_pass_percentage": 87.03,
+  "attendance_marks_pearson_r": 0.7842,
+  "attendance_marks_p_value": 2.5924e-53,
+  "subject_wise_average_marks": {
+    "Probability & Statistics": 52.39,
+    "Discrete Mathematics": 54.91,
+    "Data Structures & Algorithms": 61.8,
+    "Computer Networks": 62.79,
+    "Database Management Systems": 64.77,
+    "Python for Data Science": 66.05
+  },
+  "subject_wise_pass_percentage": {
+    "Probability & Statistics": 77.0,
+    "Discrete Mathematics": 82.4,
+    "Data Structures & Algorithms": 89.6,
+    "Computer Networks": 89.2,
+    "Database Management Systems": 91.4,
+    "Python for Data Science": 92.6
+  },
+  "grade_distribution": {
+    "A": 8,
+    "B": 18,
+    "C": 46,
+    "D": 58,
+    "E": 92,
+    "F": 28
+  },
+  "class_wise_summary": {
+    "B.Tech AI & ML": {
+      "students": 62,
+      "avg_marks": 59.63,
+      "avg_attendance_pct": 76.46,
+      "pass_percentage": 88.71
+    },
+    "B.Tech CSE": {
+      "students": 108,
+      "avg_marks": 59.97,
+      "avg_attendance_pct": 77.82,
+      "pass_percentage": 86.11
+    },
+    "B.Tech Data Science": {
+      "students": 80,
+      "avg_marks": 61.73,
+      "avg_attendance_pct": 77.14,
+      "pass_percentage": 92.5
+    }
+  },
+  "exam_type_summary": {
+    "End-Term": {
+      "records": 1500,
+      "avg_marks": 63.23,
+      "pass_percentage": 90.2
+    },
+    "Mid-Term": {
+      "records": 1500,
+      "avg_marks": 57.67,
+      "pass_percentage": 83.87
+    }
+  }
+}

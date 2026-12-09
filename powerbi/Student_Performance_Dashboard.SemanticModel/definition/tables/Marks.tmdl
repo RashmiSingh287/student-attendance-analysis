@@ -1,0 +1,63 @@
+table Marks
+	lineageTag: e039e821-2223-45fd-961a-e8b560fa6c56
+
+	column marks_id
+		dataType: string
+		isKey
+		lineageTag: 7d66ddd1-3044-4106-b532-ae28e01f3af5
+		summarizeBy: none
+		sourceColumn: marks_id
+
+	column student_id
+		dataType: string
+		lineageTag: a69c017a-7200-4236-9668-2046b97490b2
+		summarizeBy: none
+		sourceColumn: student_id
+
+	column subject_id
+		dataType: string
+		lineageTag: 6334ceb6-0d61-4cf8-9948-faa147cdb378
+		summarizeBy: none
+		sourceColumn: subject_id
+
+	column exam_type
+		dataType: string
+		lineageTag: 0ab84a76-ddba-4d3c-b16f-c366f223a685
+		summarizeBy: none
+		sourceColumn: exam_type
+
+	column marks_obtained
+		dataType: int64
+		formatString: 0
+		lineageTag: c88e03e4-dcf2-4867-946f-722e80ad5540
+		summarizeBy: average
+		sourceColumn: marks_obtained
+
+	column maximum_marks
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ab57226-2e5e-4043-90b5-57aa306be2af
+		summarizeBy: sum
+		sourceColumn: maximum_marks
+
+	column exam_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bc990c6e-6337-4f79-b601-ae49676d196e
+		summarizeBy: none
+		sourceColumn: exam_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Marks = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\RASHMI\OneDrive\Desktop\project\student-attendance-analysis\data\clean\marks.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"marks_id", type text}, {"student_id", type text}, {"subject_id", type text}, {"exam_type", type text}, {"marks_obtained", Int64.Type}, {"maximum_marks", Int64.Type}, {"exam_date", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

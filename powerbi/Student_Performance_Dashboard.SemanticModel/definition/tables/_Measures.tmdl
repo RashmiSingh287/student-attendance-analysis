@@ -1,0 +1,74 @@
+table _Measures
+	lineageTag: b8f0f8ab-5e6e-4258-a204-bf77a8f4a8fe
+
+	measure 'Total Students' = DISTINCTCOUNT(Students[student_id])
+		formatString: #,##0
+		lineageTag: 186a8d92-5086-415c-9b82-c00231c55766
+
+	measure 'Total Subjects' = DISTINCTCOUNT(Subjects[subject_id])
+		formatString: #,##0
+		lineageTag: 8168fd69-da31-48ad-914c-5327b51de14c
+
+	measure 'Average Marks' = AVERAGE(Marks[marks_obtained])
+		formatString: 0.00
+		lineageTag: 117e3ef7-38f7-4f63-a0df-73cea09a85ad
+
+	measure 'Students Passed' = COUNTROWS(FILTER(VALUES(Students[student_id]), CALCULATE(AVERAGE(Marks[marks_obtained])) >= 40))
+		formatString: #,##0
+		lineageTag: 20ff8f9e-549d-46c6-829b-d2811b3b3786
+
+	measure 'Students Failed' = COUNTROWS(FILTER(VALUES(Students[student_id]), CALCULATE(AVERAGE(Marks[marks_obtained])) < 40))
+		formatString: #,##0
+		lineageTag: c6a2dc22-67f8-4b0c-8bf8-d86a603c58c0
+
+	measure 'Pass Percentage' = DIVIDE([Students Passed], [Total Students], 0)
+		formatString: 0.0%
+		lineageTag: 7a27efa4-f8e8-4b70-90bd-22ae3f55fb1f
+
+	measure 'Fail Percentage' = DIVIDE([Students Failed], [Total Students], 0)
+		formatString: 0.0%
+		lineageTag: f6389a94-fb6e-42b7-b3c9-c1f5b24e9123
+
+	measure 'Average Attendance' = DIVIDE(SUM(Attendance[attended_classes]), SUM(Attendance[total_classes]), 0)
+		formatString: 0.0%
+		lineageTag: 3f5ec943-22de-4eac-ac6c-d2c576382d35
+
+	measure 'Low Attendance Students' = COUNTROWS(FILTER(VALUES(Students[student_id]), CALCULATE(DIVIDE(SUM(Attendance[attended_classes]), SUM(Attendance[total_classes]), 0)) < 0.75))
+		formatString: #,##0
+		lineageTag: 827159e6-e9a5-4862-93e4-e99b49097a25
+
+	measure 'Students Requiring Attention' = COUNTROWS(FILTER(VALUES(Students[student_id]), CALCULATE(AVERAGE(Marks[marks_obtained])) < 40 || CALCULATE(DIVIDE(SUM(Attendance[attended_classes]), SUM(Attendance[total_classes]), 0)) < 0.75))
+		formatString: #,##0
+		lineageTag: 5a334be9-5a29-4ae2-a0ff-789509d34900
+
+	measure 'Subject-wise Average Marks' = CALCULATE(AVERAGE(Marks[marks_obtained]))
+		formatString: 0.00
+		lineageTag: 73f0456e-b4b5-45b4-9f7c-fae238886bfa
+
+	measure 'Subject-wise Pass Percentage' = DIVIDE(COUNTROWS(FILTER(Marks, Marks[marks_obtained] >= RELATED(Subjects[passing_marks]))), COUNTROWS(Marks), 0)
+		formatString: 0.0%
+		lineageTag: 9c45253e-26d3-49ca-afe5-4ce8366e60a5
+
+	measure 'Overall Performance' =
+			VAR avg_m = [Average Marks]
+			RETURN
+			IF(ISBLANK(avg_m), BLANK(),
+			IF(avg_m >= 75, "Excellent",
+			IF(avg_m >= 60, "Good",
+			IF(avg_m >= 40, "Average", "Needs Attention"))))
+		lineageTag: 4aee1223-7b81-4d37-a603-31958bdca156
+
+	column MeasurePlaceholder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f6356eb5-ef27-4539-855a-1c48d485c440
+		summarizeBy: sum
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = {1}
+
+	annotation PBI_Id = c324c066eb53450e862d6fbc1c8a588e
+

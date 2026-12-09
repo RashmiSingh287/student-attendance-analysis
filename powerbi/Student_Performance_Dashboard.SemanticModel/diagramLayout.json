@@ -1,0 +1,101 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 727.71946778037841,
+            "y": 415.65784785264395
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "b8f0f8ab-5e6e-4258-a204-bf77a8f4a8fe",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 488.59939689973487,
+            "y": 250.98159402700276
+          },
+          "nodeIndex": "Attendance",
+          "nodeLineageTag": "507fafbc-5529-43e8-a834-355ea7262ae9",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 493.71946778037841,
+            "y": 525.05614584681484
+          },
+          "nodeIndex": "DimDate",
+          "nodeLineageTag": "0c60a52f-e11c-4847-9d98-1d10a1b17ccb",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 332.33917794453305,
+            "y": -50
+          },
+          "nodeIndex": "Marks",
+          "nodeLineageTag": "e039e821-2223-45fd-961a-e8b560fa6c56",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 248
+        },
+        {
+          "location": {
+            "x": 206.64061561523431,
+            "y": 781.31569570528791
+          },
+          "nodeIndex": "Students",
+          "nodeLineageTag": "67e03ac7-018d-458a-a3de-c8f1e2df6140",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 528.10983412130122
+          },
+          "nodeIndex": "Subjects",
+          "nodeLineageTag": "bc68d9db-08b9-43ec-8b61-58e9c2f336df",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
